@@ -6,3 +6,4 @@ Welcome to the IoliteCoding_SerialCommands wiki!
 >
 >Command structure
 >> [Message protocol](https://github.com/IoliteCoding/IoliteCoding_SerialCommands/wiki/Message-protocol)
+>> [Command structure](https://github.com/IoliteCoding/IoliteCoding_SerialCommands/wiki/Command-Structure)
