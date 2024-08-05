@@ -4,5 +4,5 @@ Welcome to the IoliteCoding_SerialCommands wiki!
 >Callbacks  
 >> [About callbacks](https://github.com/IoliteCoding/IoliteCoding_SerialCommands/wiki/Command-callback)
 >
->Message protocol
+>Command structure
 >> [Message protocol](https://github.com/IoliteCoding/IoliteCoding_SerialCommands/wiki/Message-protocol)
