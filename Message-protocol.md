@@ -1,6 +1,4 @@
 Every piece of the message is made out of a byte (8 bits).  
-Although the conversion from and to hexadecimal values is not always that easy, it is often used by applications as Visual Studio Code 
-to allow sending data to the serial port.  
 If we just sent text, this will be translated to the byte representation of that character (ASCII) even if it is a decimal number.  
 For example 0 -> 9 is in ASCII: 48 -> 57.
 
@@ -17,21 +15,7 @@ This means that 0xFE and 0xFF cannot be used as a value in the message.
 
 ### Structure of a command
 
-As said, the command start with 0xFE. Next is a byte witch provides the total length of the command without the start, stop and length byte.
-Followed by the address of the command, the data and finally 0xFF as the stop byte.  
-Lets map this out:
-
-| Start | Message length | address | data1 | stop  |
-| :---: | :------------: | :-----: | :---: | :---: |
-| 0xFE  | 0x02           | 0x0A    | 0x7C  | 0xFF  |
-
-> * 0xFE -> start byte
-> * 0x02 -> message length
-> * 0x0A -> command n° 10 address
-> * 0x7C -> some data (0x7C is '|' in ASCII)
-> * 0xFF -> stop bit
-
-In this example the message length is 2 (0x02 in hex): 1 byte for the address and 1 byte for the data.
+see: [Command Structure](https://github.com/IoliteCoding/IoliteCoding_SerialCommands/wiki/Command-Structure)
 
 ### Limitations
 
